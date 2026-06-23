@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/TaskMaster/AVR-LA/NPI/CNANO_OOB/Final_OOB/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/default/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

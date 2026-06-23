@@ -1,0 +1,62 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.mplabx.project.avr32la32-cnano-out-of-box-firmware-vscode-mcc",
+        "version": "1.0.0",
+        "displayName": "AVR32LA32 Curiosity Nano Out-Of-Box",
+        "projectName": "avr32la32-cnano-out-of-box-firmware-vscode-mcc",
+        "shortDescription": "This project is preloaded on the AVR32LA32 Curiosity Nano board and runs automatically when the board is powered on for the first time. It features two scenarios which can be alternated by sending specific commands through serial communication(UART).",
+        "ide": [
+            {
+                "name": "MPLAB-VSCODE",
+                "semverRange": ">=1.2.5"
+            },
+            {
+                "name": "MPLAB X",
+                "semverRange": ">=6.30.0"
+            }
+        ],
+        "compiler": [
+            {
+                "name": "XC8",
+                "semverRange": "^3.10.0"
+            }
+        ],
+        "dfp": {
+            "name": "AVR-Lx_DFP",
+            "semverRange": "^1.3.46"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": ">=5.7.0"
+        },
+        "device": [
+            {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.contentRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "category": "com.microchip.device",
+                    "name": "AVR32LA32",
+                    "versionRange": "*"
+                }
+            }
+        ],
+        "author": "Prasanna Mahendravada",
+        "peripherals": ["USART","TCB","PTC"],
+        "keywords": ["Curiosity Nano", "Touch","MCC"],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}

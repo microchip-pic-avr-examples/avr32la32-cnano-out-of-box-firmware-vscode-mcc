@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/free/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,1978 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\cmake\avr32la32-cnano-out-of-box-firmware-vscode-mcc\default\..\..\..\config.mcc\mcc_generated_files\touch\libraries\qtm_acq_avr32la_0x0059.X.a(avr_acq_x_avr32la.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o (qtm_acquisition_process)
+C:\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\cmake\avr32la32-cnano-out-of-box-firmware-vscode-mcc\default\..\..\..\config.mcc\mcc_generated_files\touch\libraries\qtm_touch_key_avr32la_0x0002.X.a(avr_touch_key_x_avr32la.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o (qtm_update_qtlib_timer)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o (__do_copy_data)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o (__ltsf2)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o (__fixunssfsi)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o) (__fp_cmp)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o) (__fp_splitA)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o) (__fp_zero)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o (__gtsf2)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o (__mulsf3)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o) (__mulsf3x)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o) (__fp_inf)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o) (__fp_nan)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o) (__fp_pscA)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o) (__fp_pscB)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o) (__fp_round)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+                              C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o (exit)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o (puts)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+                              CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o (_stdout)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o) (_Exit)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o) (fputs)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+                              c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o) (_exit)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+                              C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o (__udivmodsi4)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+                              C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o (__umulhisi3)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+                              C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o (__prologue_saves__)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+                              C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o (__epilogue_restores__)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+                              C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o (__lshrdi3)
+c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+                              C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o (__cmpdi2_with_0)
+
+Allocating common symbols
+Common symbol       size              file
+
+__stdout_used       0x2               c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+qtlib_key_grp_data_set1
+                    0x6               CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+interrupt_cnt       0x1               CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ptc_qtlib_node_stat1
+                    0x5               CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+touch_acq_signals_raw
+                    0x2               CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+qtlib_key_data_set1
+                    0x6               CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ .bss           0x0000000000000000        0x0 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .text.CLKCTRL_AutoTuneEnable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .text.CLKCTRL_AutoTuneDisable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .text.CLKCTRL_TuneSet
+                0x0000000000000000       0x3c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_Start
+                0x0000000000000000       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_Stop
+                0x0000000000000000       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_StartPIT
+                0x0000000000000000       0x38 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_StopPIT
+                0x0000000000000000       0x38 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_SetCMPIsrCallback
+                0x0000000000000000       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_SetPITIsrCallback
+                0x0000000000000000       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_WriteCounter
+                0x0000000000000000       0x3e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_ReadCounter
+                0x0000000000000000       0x2e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_ReadPeriod
+                0x0000000000000000       0x18 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_EnableCMPInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_DisableCMPInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_EnableOVFInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_DisableOVFInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_EnablePITInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_DisablePITInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_ClearOVFInterruptFlag
+                0x0000000000000000       0x1a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text.RTC_IsOVFInterruptEnabled
+                0x0000000000000000       0x2a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .rodata.Timer_TCB0
+                0x0000000000000000       0x16 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_Deinitialize
+                0x0000000000000000       0x5c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_Start
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_Stop
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_Write
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_Read
+                0x0000000000000000       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_CaptureCompareWrite
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_CaptureCompareRead
+                0x0000000000000000       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_EnableCaptInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_EnableOvfInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_DisableCaptInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_DisableOvfInterrupt
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_IsCaptInterruptFlagSet
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_IsOvfInterruptFlagSet
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_ClearCaptInterruptFlag
+                0x0000000000000000       0x1a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_ClearOvfInterruptFlag
+                0x0000000000000000       0x1a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_IsCaptInterruptEnabled
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text.TCB0_IsOvfInterruptEnabled
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .text.touch_mainloop_example
+                0x0000000000000000       0x24 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .text.touch_status_display
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_info    0x0000000000000000      0x35e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_abbrev  0x0000000000000000       0x85 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_aranges
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_ranges  0x0000000000000000       0x18 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_line    0x0000000000000000      0x18b CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_str     0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .comment       0x0000000000000000       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .debug_frame   0x0000000000000000       0x54 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.get_sensor_node_signal
+                0x0000000000000000       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.update_sensor_node_signal
+                0x0000000000000000       0x42 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.get_sensor_node_reference
+                0x0000000000000000       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.update_sensor_node_reference
+                0x0000000000000000       0x42 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.get_sensor_cc_val
+                0x0000000000000000       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.update_sensor_cc_val
+                0x0000000000000000       0x42 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.update_sensor_state
+                0x0000000000000000       0x44 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text.calibrate_node
+                0x0000000000000000       0x4c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_Enable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_Disable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_ReceiveEnable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_ReceiveDisable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_IsAutoBaudDetectError
+                0x0000000000000000       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_AutoBaudDetectErrorReset
+                0x0000000000000000       0x3e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_TxCollisionDetectionEnable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text.USART0_TxCollisionDetectionDisable
+                0x0000000000000000       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .text          0x0000000000000000        0x0 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .data          0x0000000000000000        0x0 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .rodata.PTC_EXTINT_PINS
+                0x0000000000000000        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .rodata.ptc_ext_int_select
+                0x0000000000000000        0x1 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .rodata.ptc_wcomp_happened_pointer
+                0x0000000000000000        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+ .stack.descriptors
+                0x0000000000000000       0x6a c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+ .stack.descriptors
+                0x0000000000000000       0x32 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+ .stack.descriptors
+                0x0000000000000000       0x2f c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+ .stack.descriptors
+                0x0000000000000000       0x2a c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+ .stack.descriptors
+                0x0000000000000000       0x31 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+ .stack.descriptors
+                0x0000000000000000       0x18 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x73 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .stack.descriptors
+                0x0000000000000000       0x12 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .stack.descriptors
+                0x0000000000000000       0x1b c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .text.__init_stdout
+                0x0000000000000000       0x1e c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .data.f        0x0000000000000000       0x10 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ COMMON         0x0000000000000000        0x2 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x2e c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .text          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .data          0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .bss           0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .stack.descriptors
+                0x0000000000000000       0x1d c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x0000000000000000 0x0000000000008000 xr
+data             0x0000000000807800 0x0000000000000800 rw !x
+eeprom           0x0000000000810000 0x0000000000000200 rw !x
+fuse             0x0000000000820000 0x000000000000000c rw !x
+lock             0x0000000000830000 0x0000000000000400 rw !x
+signature        0x0000000000840000 0x0000000000000400 rw !x
+user_signatures  0x0000000000850000 0x0000000000000400 rw !x
+bootrow          0x0000000000860000 0x0000000000000400 rw !x
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x807800
+                0x0000000000008000                __RODATA_PM_OFFSET__ = 0x8000
+LOAD C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+                0x0000000000000001                __MPLAB_BUILD = 0x1
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\example\touch_example.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+LOAD CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+LOAD C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+LOAD C:\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\cmake\avr32la32-cnano-out-of-box-firmware-vscode-mcc\default\..\..\..\config.mcc\mcc_generated_files\touch\libraries\qtm_acq_avr32la_0x0059.X.a
+LOAD C:\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\cmake\avr32la32-cnano-out-of-box-firmware-vscode-mcc\default\..\..\..\config.mcc\mcc_generated_files\touch\libraries\qtm_touch_key_avr32la_0x0002.X.a
+START GROUP
+LOAD c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a
+LOAD c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a
+LOAD c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a
+LOAD C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3\libavr32la32.a
+END GROUP
+                [0x0000000000000000]                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x0000000000807800]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x802000
+                [0x0000000000008000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x100000
+                [0x0000000000000800]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x0000000000000200]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x000000000000000c]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x0000000000000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x0000000000000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000008000                __RODATA_PM_OFFSET__ = DEFINED (__RODATA_PM_OFFSET__)?__RODATA_PM_OFFSET__:0x8000
+                0x0000000000000400                __BOOTROW_REGION_LENGTH__ = DEFINED (__BOOTROW_REGION_LENGTH__)?__BOOTROW_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x0000000000000000       0xfe
+ *(.vectors)
+ .vectors       0x0000000000000000       0x74 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+                0x0000000000000000                __vector_default
+                0x0000000000000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+ *(.dinit)
+ .dinit         0x0000000000000074       0x35 data_init
+                0x00000000000000aa                . = ALIGN (0x2)
+ *fill*         0x00000000000000a9        0x1 
+                0x00000000000000aa                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000000000000aa        0x0 linker stubs
+ *(.trampolines*)
+                0x00000000000000aa                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+                0x00000000000000aa                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000000000000aa                __ctors_start = .
+ *(.ctors)
+                0x00000000000000aa                __ctors_end = .
+                0x00000000000000aa                __dtors_start = .
+ *(.dtors)
+                0x00000000000000aa                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x00000000000000aa        0x0 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+                0x00000000000000aa                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000000000000aa        0xc C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x00000000000000b6       0x3c c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_copy_data.o)
+                0x00000000000000b6                __do_copy_data
+                0x00000000000000e4                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000000000000f2        0x8 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ *(.init9)
+                0x00000000000000fa                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x00000000000000fa        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+                0x00000000000000fa                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x00000000000000fa        0x4 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ *(.fini0)
+                0x00000000000000fe                _etext = .
+
+.data           0x0000000000807800        0x0 load address 0x00000000000000fe
+                [!provide]                        PROVIDE (__data_start, .)
+ *(.gnu.linkonce.d*)
+                0x0000000000807800                . = ALIGN (0x2)
+                0x0000000000807800                _edata = .
+                [!provide]                        PROVIDE (__data_end, .)
+
+.bss            0x0000000000807800       0x14
+                [!provide]                        PROVIDE (__bss_start, .)
+ *(COMMON)
+ COMMON         0x0000000000807800       0x14 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807800                qtlib_key_grp_data_set1
+                0x0000000000807806                interrupt_cnt
+                0x0000000000807807                ptc_qtlib_node_stat1
+                0x000000000080780c                touch_acq_signals_raw
+                0x000000000080780e                qtlib_key_data_set1
+                [!provide]                        PROVIDE (__bss_end, .)
+                0x00000000000000fe                __data_load_start = LOADADDR (.data)
+                0x00000000000000fe                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0000000000807814        0x0
+                [!provide]                        PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                        PROVIDE (__noinit_end, .)
+                0x0000000000807814                _end = .
+
+.eeprom         0x0000000000810000        0x0
+ *(.eeprom*)
+                0x0000000000810000                __eeprom_end = .
+
+.fuse           0x0000000000820000        0xc
+ *(.fuse)
+ .fuse          0x0000000000820000        0xc CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+                0x0000000000820000                __fuse
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.bootrow
+ *(.bootrow*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x5b
+ *(.comment)
+ .comment       0x0000000000000000       0x2f CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+                                         0x30 (size before relaxing)
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .comment       0x000000000000002f       0x30 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+ .comment       0x000000000000002f       0x2c c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+                                         0x2d (size before relaxing)
+ .comment       0x000000000000005b       0x2d c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .comment       0x000000000000005b       0x2d c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .comment       0x000000000000005b       0x2d c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .comment       0x000000000000005b       0x2d c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+
+.stack.descriptors.hdr
+                0x0000000000000000      0x142
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+ .stack.descriptors.hdr
+                0x000000000000000e        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+ .stack.descriptors.hdr
+                0x000000000000001c        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+ .stack.descriptors.hdr
+                0x000000000000002a        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+ .stack.descriptors.hdr
+                0x0000000000000038        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+ .stack.descriptors.hdr
+                0x0000000000000046        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+ .stack.descriptors.hdr
+                0x0000000000000054        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+ .stack.descriptors.hdr
+                0x0000000000000062        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+ .stack.descriptors.hdr
+                0x0000000000000070        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+ .stack.descriptors.hdr
+                0x000000000000007e        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+ .stack.descriptors.hdr
+                0x000000000000008c        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+ .stack.descriptors.hdr
+                0x000000000000009a        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+ .stack.descriptors.hdr
+                0x00000000000000a8        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+ .stack.descriptors.hdr
+                0x00000000000000b6        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+ .stack.descriptors.hdr
+                0x00000000000000c4        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .stack.descriptors.hdr
+                0x00000000000000d2        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .stack.descriptors.hdr
+                0x00000000000000e0        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .stack.descriptors.hdr
+                0x00000000000000ee        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+ .stack.descriptors.hdr
+                0x00000000000000fc        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_exit.o)
+ .stack.descriptors.hdr
+                0x000000000000010a        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+ .stack.descriptors.hdr
+                0x0000000000000118        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+ .stack.descriptors.hdr
+                0x0000000000000126        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+ .stack.descriptors.hdr
+                0x0000000000000134        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x5e8
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x20 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .debug_aranges
+                0x0000000000000020       0x80 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_aranges
+                0x00000000000000a0       0x20 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_aranges
+                0x00000000000000c0       0x40 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_aranges
+                0x0000000000000100       0x18 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .debug_aranges
+                0x0000000000000118       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_aranges
+                0x0000000000000140       0x90 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_aranges
+                0x00000000000001d0       0x20 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_aranges
+                0x00000000000001f0       0xc8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_aranges
+                0x00000000000002b8       0xb8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_aranges
+                0x0000000000000370       0x98 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_aranges
+                0x0000000000000408      0x100 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_aranges
+                0x0000000000000508       0xe0 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000    0x2e247
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000     0x1baa C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ .debug_info    0x0000000000001baa      0x1b3 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .debug_info    0x0000000000001d5d     0x5d07 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_info    0x0000000000007a64      0x395 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_info    0x0000000000007df9      0x8d1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_info    0x00000000000086ca     0x58e4 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .debug_info    0x000000000000dfae      0x404 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_info    0x000000000000e3b2     0x590a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_info    0x0000000000013cbc      0x2dc CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_info    0x0000000000013f98     0x589d CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_info    0x0000000000019835     0x58fd CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_info    0x000000000001f132     0x68af CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_info    0x00000000000259e1     0x6497 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_info    0x000000000002be78     0x23cf C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_abbrev   0x0000000000000000     0x2e01
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000     0x1a32 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ .debug_abbrev  0x0000000000001a32       0x14 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .debug_abbrev  0x0000000000001a46      0x2a8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_abbrev  0x0000000000001cee       0xac CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_abbrev  0x0000000000001d9a      0x113 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_abbrev  0x0000000000001ead       0xe7 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .debug_abbrev  0x0000000000001f94       0xd0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_abbrev  0x0000000000002064      0x139 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_abbrev  0x000000000000219d       0x37 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_abbrev  0x00000000000021d4      0x176 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_abbrev  0x000000000000234a      0x1df CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_abbrev  0x0000000000002529      0x24c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_abbrev  0x0000000000002775      0x305 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_abbrev  0x0000000000002a7a      0x387 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_line     0x0000000000000000     0x41ba
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000      0x145 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ .debug_line    0x0000000000000145      0x103 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+ .debug_line    0x0000000000000248      0x743 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_line    0x000000000000098b      0x1e2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_line    0x0000000000000b6d      0x318 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_line    0x0000000000000e85      0x17f CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .debug_line    0x0000000000001004      0x289 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_line    0x000000000000128d      0x480 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_line    0x000000000000170d      0x11b CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_line    0x0000000000001828      0x5e8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_line    0x0000000000001e10      0x540 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_line    0x0000000000002350      0x544 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_line    0x0000000000002894      0x794 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_line    0x0000000000003028     0x1192 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_frame    0x0000000000000000     0x155c
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000      0x1b4 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_frame   0x00000000000001b4       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_frame   0x00000000000001e8       0xb4 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_frame   0x000000000000029c       0x54 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_frame   0x00000000000002f0      0x2bc CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_frame   0x00000000000005ac       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_frame   0x00000000000005e0      0x35c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_frame   0x000000000000093c      0x2d8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_frame   0x0000000000000c14      0x258 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_frame   0x0000000000000e6c      0x3b4 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_frame   0x0000000000001220      0x33c C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_str      0x0000000000000000      0xfa4
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0xbdf C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+ .debug_str     0x0000000000000bdf       0x1f CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_str     0x0000000000000bfe        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_str     0x0000000000000bfe        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_str     0x0000000000000bfe        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\config_bits.c.o
+ .debug_str     0x0000000000000bfe        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_str     0x0000000000000bfe       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_str     0x0000000000000c2e        0x0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_str     0x0000000000000c2e        0x9 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_str     0x0000000000000c37        0xa CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_str     0x0000000000000c41       0x16 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_str     0x0000000000000c57       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_str     0x0000000000000c67      0x33d C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x518
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x88 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+ .debug_ranges  0x0000000000000088       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+ .debug_ranges  0x0000000000000098       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+ .debug_ranges  0x00000000000000c8       0x18 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+ .debug_ranges  0x00000000000000e0       0x80 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+ .debug_ranges  0x0000000000000160       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+ .debug_ranges  0x0000000000000170       0xb8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+ .debug_ranges  0x0000000000000228       0xa8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+ .debug_ranges  0x00000000000002d0       0x88 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+ .debug_ranges  0x0000000000000358       0xf0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+ .debug_ranges  0x0000000000000448       0xd0 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(C:\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\out\avr32la32-cnano-out-of-box-firmware-vscode-mcc\default.elf elf32-avr)
+LOAD linker stubs
+LOAD data_init
+
+.note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+
+.bss.isTouchPressed
+                0x0000000000807887        0x1
+ .bss.isTouchPressed
+                0x0000000000807887        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.bss.blinkIntervalState
+                0x0000000000807888        0x1
+ .bss.blinkIntervalState
+                0x0000000000807888        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.bss.isSwitchPressed
+                0x0000000000807889        0x1
+ .bss.isSwitchPressed
+                0x0000000000807889        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.bss.currentProgram
+                0x000000000080788a        0x1
+ .bss.currentProgram
+                0x000000000080788a        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.bss.ramUpValue
+                0x000000000080788b        0x1
+ .bss.ramUpValue
+                0x000000000080788b        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.bss.touchInProgress.5687
+                0x000000000080788c        0x1
+ .bss.touchInProgress.5687
+                0x000000000080788c        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.bss.IO_PC2_InterruptHandler
+                0x000000000080785b        0x2
+ .bss.IO_PC2_InterruptHandler
+                0x000000000080785b        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+
+.bss.IO_PC1_InterruptHandler
+                0x000000000080785d        0x2
+ .bss.IO_PC1_InterruptHandler
+                0x000000000080785d        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+
+.bss.IO_PF3_InterruptHandler
+                0x000000000080785f        0x2
+ .bss.IO_PF3_InterruptHandler
+                0x000000000080785f        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+
+.bss.SW0_InterruptHandler
+                0x0000000000807861        0x2
+ .bss.SW0_InterruptHandler
+                0x0000000000807861        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+
+.bss.LED0_InterruptHandler
+                0x0000000000807863        0x2
+ .bss.LED0_InterruptHandler
+                0x0000000000807863        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+
+.bss.RTC_OVF_isr_cb
+                0x0000000000807865        0x2
+ .bss.RTC_OVF_isr_cb
+                0x0000000000807865        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x0000000000807865                RTC_OVF_isr_cb
+
+.bss.RTC_CMP_isr_cb
+                0x0000000000807867        0x2
+ .bss.RTC_CMP_isr_cb
+                0x0000000000807867        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x0000000000807867                RTC_CMP_isr_cb
+
+.bss.RTC_PIT_isr_cb
+                0x0000000000807869        0x2
+ .bss.RTC_PIT_isr_cb
+                0x0000000000807869        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x0000000000807869                RTC_PIT_isr_cb
+
+.bss.TCB0_CAPT_isr_cb
+                0x000000000080786b        0x2
+ .bss.TCB0_CAPT_isr_cb
+                0x000000000080786b        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+
+.bss.time_to_measure_touch_flag
+                0x000000000080788d        0x1
+ .bss.time_to_measure_touch_flag
+                0x000000000080788d        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000080788d                time_to_measure_touch_flag
+
+.bss.touch_postprocess_request
+                0x000000000080788e        0x1
+ .bss.touch_postprocess_request
+                0x000000000080788e        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000080788e                touch_postprocess_request
+
+.bss.measurement_done_touch
+                0x000000000080788f        0x1
+ .bss.measurement_done_touch
+                0x000000000080788f        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000080788f                measurement_done_touch
+
+.bss.module_error_code
+                0x0000000000807890        0x1
+ .bss.module_error_code
+                0x0000000000807890        0x1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807890                module_error_code
+
+.bss.usart0RxLastError
+                0x000000000080786f        0x2
+ .bss.usart0RxLastError
+                0x000000000080786f        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.bss.USART0_FramingErrorHandler
+                0x0000000000807871        0x2
+ .bss.USART0_FramingErrorHandler
+                0x0000000000807871        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.bss.USART0_OverrunErrorHandler
+                0x0000000000807873        0x2
+ .bss.USART0_OverrunErrorHandler
+                0x0000000000807873        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.bss.USART0_ParityErrorHandler
+                0x0000000000807875        0x2
+ .bss.USART0_ParityErrorHandler
+                0x0000000000807875        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.bss.USART0_TxCollisionHandler
+                0x0000000000807877        0x2
+ .bss.USART0_TxCollisionHandler
+                0x0000000000807877        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.bss.current_measure_channel
+                0x0000000000807879        0x2
+ .bss.current_measure_channel
+                0x0000000000807879        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.touch_seq_lib_state
+                0x0000000000807891        0x1
+ .bss.touch_seq_lib_state
+                0x0000000000807891        0x1 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.qtm_acquisition_control_working_set_ptr
+                0x000000000080787b        0x2
+ .bss.qtm_acquisition_control_working_set_ptr
+                0x000000000080787b        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.qtm_raw_data_measurements_ptr
+                0x000000000080787d        0x2
+ .bss.qtm_raw_data_measurements_ptr
+                0x000000000080787d        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.adc_busy   0x0000000000807893        0x1
+ .bss.adc_busy  0x0000000000807893        0x1 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.ptc_seq_measure_complete_pointer
+                0x000000000080787f        0x2
+ .bss.ptc_seq_measure_complete_pointer
+                0x000000000080787f        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.qtm_local_ms_timecount
+                0x0000000000807881        0x2
+ .bss.qtm_local_ms_timecount
+                0x0000000000807881        0x2 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.bss.__stdout   0x0000000000807885        0x2
+ .bss.__stdout  0x0000000000807885        0x2 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+
+.rodata         0x00000000008080fe      0xab1 load address 0x00000000000000fe
+ .rodata        0x00000000008080fe      0xab1 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.data.qtm_which_mode_current
+                0x0000000000807892        0x1 load address 0x0000000000000baf
+ .data.qtm_which_mode_current
+                0x0000000000807892        0x1 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.qtm_acquisition_process
+                0x0000000000000bb0      0x466
+ .text.qtm_acquisition_process
+                0x0000000000000bb0      0x466 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000000bb0                qtm_acquisition_process
+
+.text.qtm_key_sensors_process
+                0x0000000000001016      0x410
+ .text.qtm_key_sensors_process
+                0x0000000000001016      0x410 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000001016                qtm_key_sensors_process
+
+.text.qtm_measure_node
+                0x0000000000001426      0x2c6
+ .text.qtm_measure_node
+                0x0000000000001426      0x2c6 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.qtm_timed_feature_process
+                0x00000000000016ec      0x2a8
+ .text.qtm_timed_feature_process
+                0x00000000000016ec      0x2a8 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.PIN_MANAGER_Initialize
+                0x0000000000001994      0x1c4
+ .text.PIN_MANAGER_Initialize
+                0x0000000000001994      0x1c4 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000001994                PIN_MANAGER_Initialize
+
+.text.PlotRampInDataVisualizer
+                0x0000000000001b58      0x15c
+ .text.PlotRampInDataVisualizer
+                0x0000000000001b58      0x15c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.DetectSwitchPress
+                0x0000000000001cb4      0x11a
+ .text.DetectSwitchPress
+                0x0000000000001cb4      0x11a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+                0x0000000000001cb4                DetectSwitchPress
+
+.text.main      0x0000000000001dce      0x116
+ .text.main     0x0000000000001dce      0x116 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\main.c.o
+                0x0000000000001dce                main
+
+.text.qtm_ptc_init_acquisition_module
+                0x0000000000001ee4      0x110
+ .text.qtm_ptc_init_acquisition_module
+                0x0000000000001ee4      0x110 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000001ee4                qtm_ptc_init_acquisition_module
+
+.text.qtm_ptc_start_measurement_seq.part.3
+                0x0000000000001ff4       0xfe
+ .text.qtm_ptc_start_measurement_seq.part.3
+                0x0000000000001ff4       0xfe C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.PrintMenu
+                0x00000000000020f2       0xf8
+ .text.PrintMenu
+                0x00000000000020f2       0xf8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+                0x00000000000020f2                PrintMenu
+
+.text.qtm_disable_non_reburst_nodes
+                0x00000000000021ea       0xf0
+ .text.qtm_disable_non_reburst_nodes
+                0x00000000000021ea       0xf0 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.USART0_ErrorGet
+                0x00000000000022da       0xec
+ .text.USART0_ErrorGet
+                0x00000000000022da       0xec CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x00000000000022da                USART0_ErrorGet
+
+.text.__vector_4
+                0x00000000000023c6       0xdc
+ .text.__vector_4
+                0x00000000000023c6       0xdc CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x00000000000023c6                __vector_4
+
+.text.check_for_aks_block
+                0x00000000000024a2       0xda
+ .text.check_for_aks_block
+                0x00000000000024a2       0xda C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text           0x000000000000257c       0xd4
+ .text          0x000000000000257c       0xd4 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3x.o)
+                0x000000000000257c                __mulsf3x
+                0x00000000000025a2                __mulsf3_pse
+
+.text.USART0_Initialize
+                0x0000000000002650       0xbe
+ .text.USART0_Initialize
+                0x0000000000002650       0xbe CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000002650                USART0_Initialize
+
+.text.__vector_26
+                0x000000000000270e       0xbc
+ .text.__vector_26
+                0x000000000000270e       0xbc CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x000000000000270e                __vector_26
+
+.text.CLI_Command_Execute
+                0x00000000000027ca       0xa0
+ .text.CLI_Command_Execute
+                0x00000000000027ca       0xa0 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.__vector_27
+                0x000000000000286a       0x9c
+ .text.__vector_27
+                0x000000000000286a       0x9c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x000000000000286a                __vector_27
+
+.text.touch_sensors_config
+                0x0000000000002906       0x9c
+ .text.touch_sensors_config
+                0x0000000000002906       0x9c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+
+.text.comp_cap_delta_c_calc
+                0x00000000000029a2       0x9c
+ .text.comp_cap_delta_c_calc
+                0x00000000000029a2       0x9c C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.ptc_isr_data_capture
+                0x0000000000002a3e       0x98
+ .text.ptc_isr_data_capture
+                0x0000000000002a3e       0x98 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.RTC_Initialize
+                0x0000000000002ad6       0x96
+ .text.RTC_Initialize
+                0x0000000000002ad6       0x96 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x0000000000002ad6                RTC_Initialize
+
+.text.charge_share_test
+                0x0000000000002b6c       0x94
+ .text.charge_share_test
+                0x0000000000002b6c       0x94 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.qtm_avr_la_ptc_handler_wcomp
+                0x0000000000002c00       0x92
+ .text.qtm_avr_la_ptc_handler_wcomp
+                0x0000000000002c00       0x92 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.__vector_12
+                0x0000000000002c92       0x88
+ .text.__vector_12
+                0x0000000000002c92       0x88 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+                0x0000000000002c92                __vector_12
+
+.text.touch_process
+                0x0000000000002d1a       0x88
+ .text.touch_process
+                0x0000000000002d1a       0x88 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000002d1a                touch_process
+
+.text.qtm_calibrate_sensor_node
+                0x0000000000002da2       0x88
+ .text.qtm_calibrate_sensor_node
+                0x0000000000002da2       0x88 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000002da2                qtm_calibrate_sensor_node
+
+.text.USART0_Deinitialize
+                0x0000000000002e2a       0x7a
+ .text.USART0_Deinitialize
+                0x0000000000002e2a       0x7a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000002e2a                USART0_Deinitialize
+
+.text.__vector_5
+                0x0000000000002ea4       0x74
+ .text.__vector_5
+                0x0000000000002ea4       0x74 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x0000000000002ea4                __vector_5
+
+.text.CLOCK_Initialize
+                0x0000000000002f18       0x6c
+ .text.CLOCK_Initialize
+                0x0000000000002f18       0x6c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+                0x0000000000002f18                CLOCK_Initialize
+
+.text.select_next_channel_to_measure
+                0x0000000000002f84       0x68
+ .text.select_next_channel_to_measure
+                0x0000000000002f84       0x68 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.PlotRampOnTouchPress
+                0x0000000000002fec       0x66
+ .text.PlotRampOnTouchPress
+                0x0000000000002fec       0x66 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.VaryLEDBlinkTime
+                0x0000000000003052       0x66
+ .text.VaryLEDBlinkTime
+                0x0000000000003052       0x66 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.USART0_AutoBaudSet
+                0x00000000000030b8       0x66
+ .text.USART0_AutoBaudSet
+                0x00000000000030b8       0x66 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x00000000000030b8                USART0_AutoBaudSet
+
+.text.fputs     0x000000000000311e       0x64
+ .text.fputs    0x000000000000311e       0x64 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(fputs.o)
+                0x000000000000311e                fputs
+                0x000000000000311e                fputs_unlocked
+
+.text           0x0000000000003182       0x5e
+ .text          0x0000000000003182       0x5e c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fixunssfsi.o)
+                0x0000000000003182                __fixunssfsi
+
+.text.TCB0_Initialize
+                0x00000000000031e0       0x5c
+ .text.TCB0_Initialize
+                0x00000000000031e0       0x5c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+                0x00000000000031e0                TCB0_Initialize
+
+.text.__vector_24
+                0x000000000000323c       0x56
+ .text.__vector_24
+                0x000000000000323c       0x56 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000000323c                __vector_24
+
+.text.DetectTouchPress
+                0x0000000000003292       0x4a
+ .text.DetectTouchPress
+                0x0000000000003292       0x4a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.qtm_re_enable_non_reburst_nodes
+                0x00000000000032dc       0x48
+ .text.qtm_re_enable_non_reburst_nodes
+                0x00000000000032dc       0x48 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text           0x0000000000003324       0x48
+ .text          0x0000000000003324       0x48 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_cmp.o)
+                0x0000000000003324                __fp_cmp
+
+.text           0x000000000000336c       0x44
+ .text          0x000000000000336c       0x44 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_split3.o)
+                0x000000000000336c                __fp_split3
+                0x000000000000337c                __fp_splitA
+
+.text.libgcc.div
+                0x00000000000033b0       0x44
+ .text.libgcc.div
+                0x00000000000033b0       0x44 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_udivmodsi4.o)
+                0x00000000000033b0                __udivmodsi4
+
+.text.qtm_enable_sensor_node
+                0x00000000000033f4       0x42
+ .text.qtm_enable_sensor_node
+                0x00000000000033f4       0x42 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x00000000000033f4                qtm_enable_sensor_node
+
+.text.__vector_7
+                0x0000000000003436       0x40
+ .text.__vector_7
+                0x0000000000003436       0x40 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003436                __vector_7
+
+.text.__vector_21
+                0x0000000000003476       0x40
+ .text.__vector_21
+                0x0000000000003476       0x40 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003476                __vector_21
+
+.text.RTC_WritePeriod
+                0x00000000000034b6       0x3e
+ .text.RTC_WritePeriod
+                0x00000000000034b6       0x3e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x00000000000034b6                RTC_WritePeriod
+
+.text.port_pin_config
+                0x00000000000034f4       0x3e
+ .text.port_pin_config
+                0x00000000000034f4       0x3e C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.libgcc.builtins
+                0x0000000000003532       0x3c
+ .text.libgcc.builtins
+                0x0000000000003532       0x3c c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_ashrdi3.o)
+                0x0000000000003532                __ashrdi3
+                0x0000000000003536                __lshrdi3
+
+.text.get_sensor_state
+                0x000000000000356e       0x3a
+ .text.get_sensor_state
+                0x000000000000356e       0x3a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000000356e                get_sensor_state
+
+.text.USART0_printCHAR
+                0x00000000000035a8       0x38
+ .text.USART0_printCHAR
+                0x00000000000035a8       0x38 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x00000000000035a8                USART0_printCHAR
+
+.text.CLI_Run   0x00000000000035e0       0x34
+ .text.CLI_Run  0x00000000000035e0       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+                0x00000000000035e0                CLI_Run
+
+.text.touch_timer_handler
+                0x0000000000003614       0x34
+ .text.touch_timer_handler
+                0x0000000000003614       0x34 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000003614                touch_timer_handler
+
+.rodata.PTC_XY_PINS
+                0x000000000080b648       0x34 load address 0x0000000000003648
+ .rodata.PTC_XY_PINS
+                0x000000000080b648       0x34 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.libgcc.prologue
+                0x000000000000367c       0x32
+ .text.libgcc.prologue
+                0x000000000000367c       0x32 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_prologue.o)
+                0x000000000000367c                __prologue_saves__
+
+.text.ChangeLEDBlinkSpeedOnEvent
+                0x00000000000036ae       0x30
+ .text.ChangeLEDBlinkSpeedOnEvent
+                0x00000000000036ae       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.rodata.UART0   0x000000000080b6de       0x30 load address 0x00000000000036de
+ .rodata.UART0  0x000000000080b6de       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x000000000080b6de                UART0
+
+.text.USART0_IsTxDone
+                0x000000000000370e       0x30
+ .text.USART0_IsTxDone
+                0x000000000000370e       0x30 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x000000000000370e                USART0_IsTxDone
+
+.text.qtm_init_sensor_key.part.0
+                0x000000000000373e       0x30
+ .text.qtm_init_sensor_key.part.0
+                0x000000000000373e       0x30 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.libgcc.prologue
+                0x000000000000376e       0x30
+ .text.libgcc.prologue
+                0x000000000000376e       0x30 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_epilogue.o)
+                0x000000000000376e                __epilogue_restores__
+
+.text.USART0_FramingErrorCallbackRegister
+                0x000000000000379e       0x2e
+ .text.USART0_FramingErrorCallbackRegister
+                0x000000000000379e       0x2e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x000000000000379e                USART0_FramingErrorCallbackRegister
+
+.text.USART0_OverrunErrorCallbackRegister
+                0x00000000000037cc       0x2e
+ .text.USART0_OverrunErrorCallbackRegister
+                0x00000000000037cc       0x2e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x00000000000037cc                USART0_OverrunErrorCallbackRegister
+
+.text.USART0_ParityErrorCallbackRegister
+                0x00000000000037fa       0x2e
+ .text.USART0_ParityErrorCallbackRegister
+                0x00000000000037fa       0x2e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x00000000000037fa                USART0_ParityErrorCallbackRegister
+
+.text.USART0_TxCollisionCallbackRegister
+                0x0000000000003828       0x2e
+ .text.USART0_TxCollisionCallbackRegister
+                0x0000000000003828       0x2e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000003828                USART0_TxCollisionCallbackRegister
+
+.text.TCB0_Reset
+                0x0000000000003856       0x2c
+ .text.TCB0_Reset
+                0x0000000000003856       0x2c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.ccp_write_io
+                0x0000000000003882       0x2c
+ .text.ccp_write_io
+                0x0000000000003882       0x2c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\clock.c.o
+
+.text.ccp_write_io
+                0x00000000000038ae       0x2c
+ .text.ccp_write_io
+                0x00000000000038ae       0x2c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+
+.text.CPUINT_Initialize
+                0x00000000000038da       0x2c
+ .text.CPUINT_Initialize
+                0x00000000000038da       0x2c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\interrupt.c.o
+                0x00000000000038da                CPUINT_Initialize
+
+.text.SYSTEM_Initialize
+                0x0000000000003906       0x2c
+ .text.SYSTEM_Initialize
+                0x0000000000003906       0x2c CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\system.c.o
+                0x0000000000003906                SYSTEM_Initialize
+
+.text.DEMO_Run  0x0000000000003932       0x2a
+ .text.DEMO_Run
+                0x0000000000003932       0x2a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+                0x0000000000003932                DEMO_Run
+
+.text.USART0_AutoBaudQuery
+                0x000000000000395c       0x28
+ .text.USART0_AutoBaudQuery
+                0x000000000000395c       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x000000000000395c                USART0_AutoBaudQuery
+
+.text.USART0_IsRxReady
+                0x0000000000003984       0x28
+ .text.USART0_IsRxReady
+                0x0000000000003984       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000003984                USART0_IsRxReady
+
+.text.USART0_IsTxReady
+                0x00000000000039ac       0x28
+ .text.USART0_IsTxReady
+                0x00000000000039ac       0x28 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x00000000000039ac                USART0_IsTxReady
+
+.text.qtm_ptc_start_measurement_seq
+                0x00000000000039d4       0x28
+ .text.qtm_ptc_start_measurement_seq
+                0x00000000000039d4       0x28 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x00000000000039d4                qtm_ptc_start_measurement_seq
+
+.text.IO_PC2_SetInterruptHandler
+                0x00000000000039fc       0x26
+ .text.IO_PC2_SetInterruptHandler
+                0x00000000000039fc       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x00000000000039fc                IO_PC2_SetInterruptHandler
+
+.text.IO_PC1_SetInterruptHandler
+                0x0000000000003a22       0x26
+ .text.IO_PC1_SetInterruptHandler
+                0x0000000000003a22       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003a22                IO_PC1_SetInterruptHandler
+
+.text.IO_PF3_SetInterruptHandler
+                0x0000000000003a48       0x26
+ .text.IO_PF3_SetInterruptHandler
+                0x0000000000003a48       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003a48                IO_PF3_SetInterruptHandler
+
+.text.SW0_SetInterruptHandler
+                0x0000000000003a6e       0x26
+ .text.SW0_SetInterruptHandler
+                0x0000000000003a6e       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003a6e                SW0_SetInterruptHandler
+
+.text.LED0_SetInterruptHandler
+                0x0000000000003a94       0x26
+ .text.LED0_SetInterruptHandler
+                0x0000000000003a94       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003a94                LED0_SetInterruptHandler
+
+.text.RTC_SetOVFIsrCallback
+                0x0000000000003aba       0x26
+ .text.RTC_SetOVFIsrCallback
+                0x0000000000003aba       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\rtc.c.o
+                0x0000000000003aba                RTC_SetOVFIsrCallback
+
+.text.TCB0_CaptureCallbackRegister
+                0x0000000000003ae0       0x26
+ .text.TCB0_CaptureCallbackRegister
+                0x0000000000003ae0       0x26 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\timer\src\tcb0.c.o
+                0x0000000000003ae0                TCB0_CaptureCallbackRegister
+
+.text.CLI_Read  0x0000000000003b06       0x24
+ .text.CLI_Read
+                0x0000000000003b06       0x24 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+
+.text.touch_init
+                0x0000000000003b2a       0x24
+ .text.touch_init
+                0x0000000000003b2a       0x24 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000003b2a                touch_init
+
+.text.qtm_release_adc
+                0x0000000000003b4e       0x24
+ .text.qtm_release_adc
+                0x0000000000003b4e       0x24 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.USART0_TransmitEnable
+                0x0000000000003b72       0x22
+ .text.USART0_TransmitEnable
+                0x0000000000003b72       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000003b72                USART0_TransmitEnable
+
+.text.USART0_TransmitDisable
+                0x0000000000003b94       0x22
+ .text.USART0_TransmitDisable
+                0x0000000000003b94       0x22 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000003b94                USART0_TransmitDisable
+
+.text           0x0000000000003bb6       0x22
+ .text          0x0000000000003bb6       0x22 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_round.o)
+                0x0000000000003bb6                __fp_round
+
+.text.USART0_Write
+                0x0000000000003bd8       0x20
+ .text.USART0_Write
+                0x0000000000003bd8       0x20 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000003bd8                USART0_Write
+
+.text.qtm_error_callback
+                0x0000000000003bf8       0x1e
+ .text.qtm_error_callback
+                0x0000000000003bf8       0x1e CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+
+.text.qtm_avr_la_ptc_handler_eoc
+                0x0000000000003c16       0x1e
+ .text.qtm_avr_la_ptc_handler_eoc
+                0x0000000000003c16       0x1e C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000003c16                qtm_avr_la_ptc_handler_eoc
+
+.text.libgcc.mul
+                0x0000000000003c34       0x1e
+ .text.libgcc.mul
+                0x0000000000003c34       0x1e c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_umulhisi3.o)
+                0x0000000000003c34                __umulhisi3
+
+.text.LEDToggle
+                0x0000000000003c52       0x1a
+ .text.LEDToggle
+                0x0000000000003c52       0x1a CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\application.c.o
+                0x0000000000003c52                LEDToggle
+
+.text.qtm_claim_adc.constprop.0
+                0x0000000000003c6c       0x18
+ .text.qtm_claim_adc.constprop.0
+                0x0000000000003c6c       0x18 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text.qtm_measure_complete_callback
+                0x0000000000003c84       0x16
+ .text.qtm_measure_complete_callback
+                0x0000000000003c84       0x16 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+
+.text.USART0_Read
+                0x0000000000003c9a       0x16
+ .text.USART0_Read
+                0x0000000000003c9a       0x16 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000003c9a                USART0_Read
+
+.text.qtm_update_qtlib_timer
+                0x0000000000003cb0       0x16
+ .text.qtm_update_qtlib_timer
+                0x0000000000003cb0       0x16 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000003cb0                qtm_update_qtlib_timer
+
+.text.exit      0x0000000000003cc6       0x16
+ .text.exit     0x0000000000003cc6       0x16 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+                0x0000000000003cc6                exit
+
+.text.qtm_ptc_qtlib_assign_signal_memory
+                0x0000000000003cdc       0x14
+ .text.qtm_ptc_qtlib_assign_signal_memory
+                0x0000000000003cdc       0x14 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000003cdc                qtm_ptc_qtlib_assign_signal_memory
+
+.text.qtm_init_sensor_key
+                0x0000000000003cf0       0x14
+ .text.qtm_init_sensor_key
+                0x0000000000003cf0       0x14 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+                0x0000000000003cf0                qtm_init_sensor_key
+
+.text.puts      0x0000000000003d04       0x12
+ .text.puts     0x0000000000003d04       0x12 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(puts.o)
+                0x0000000000003d04                puts
+
+.text.libgcc    0x0000000000003d16       0x12
+ .text.libgcc   0x0000000000003d16       0x12 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/avrxmega3\libgcc.a(_cmpdi2_with_0.o)
+                0x0000000000003d16                __cmpdi2_with_0
+
+.text.IO_PC2_DefaultInterruptHandler
+                0x0000000000003d28       0x10
+ .text.IO_PC2_DefaultInterruptHandler
+                0x0000000000003d28       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003d28                IO_PC2_DefaultInterruptHandler
+
+.text.IO_PC1_DefaultInterruptHandler
+                0x0000000000003d38       0x10
+ .text.IO_PC1_DefaultInterruptHandler
+                0x0000000000003d38       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003d38                IO_PC1_DefaultInterruptHandler
+
+.text.IO_PF3_DefaultInterruptHandler
+                0x0000000000003d48       0x10
+ .text.IO_PF3_DefaultInterruptHandler
+                0x0000000000003d48       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003d48                IO_PF3_DefaultInterruptHandler
+
+.text.SW0_DefaultInterruptHandler
+                0x0000000000003d58       0x10
+ .text.SW0_DefaultInterruptHandler
+                0x0000000000003d58       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003d58                SW0_DefaultInterruptHandler
+
+.text.LED0_DefaultInterruptHandler
+                0x0000000000003d68       0x10
+ .text.LED0_DefaultInterruptHandler
+                0x0000000000003d68       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\pins.c.o
+                0x0000000000003d68                LED0_DefaultInterruptHandler
+
+.text.USART0_DefaultFramingErrorCallback
+                0x0000000000003d78       0x10
+ .text.USART0_DefaultFramingErrorCallback
+                0x0000000000003d78       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.text.USART0_DefaultOverrunErrorCallback
+                0x0000000000003d88       0x10
+ .text.USART0_DefaultOverrunErrorCallback
+                0x0000000000003d88       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.text.USART0_DefaultParityErrorCallback
+                0x0000000000003d98       0x10
+ .text.USART0_DefaultParityErrorCallback
+                0x0000000000003d98       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.text.USART0_DefaultTxCollisionCallback
+                0x0000000000003da8       0x10
+ .text.USART0_DefaultTxCollisionCallback
+                0x0000000000003da8       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+
+.rodata.port_array
+                0x000000000080bdb8        0xe load address 0x0000000000003db8
+ .rodata.port_array
+                0x000000000080bdb8        0xe C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text           0x0000000000003dc6        0xe
+ .text          0x0000000000003dc6        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_zero.o)
+                0x0000000000003dc6                __fp_zero
+                0x0000000000003dc8                __fp_szero
+
+.text           0x0000000000003dd4        0xe
+ .text          0x0000000000003dd4        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscA.o)
+                0x0000000000003dd4                __fp_pscA
+
+.text           0x0000000000003de2        0xe
+ .text          0x0000000000003de2        0xe c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_pscB.o)
+                0x0000000000003de2                __fp_pscB
+
+.text           0x0000000000003df0        0xc
+ .text          0x0000000000003df0        0xc c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_inf.o)
+                0x0000000000003df0                __fp_inf
+
+.text           0x0000000000003dfc        0xa
+ .text          0x0000000000003dfc        0xa c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(cmpsf2.o)
+                0x0000000000003dfc                __nesf2
+                0x0000000000003dfc                __eqsf2
+                0x0000000000003dfc                __cmpsf2
+                0x0000000000003dfc                __ltsf2
+                0x0000000000003dfc                __lesf2
+
+.text           0x0000000000003e06        0xa
+ .text          0x0000000000003e06        0xa c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(gesf2.o)
+                0x0000000000003e06                __gesf2
+                0x0000000000003e06                __gtsf2
+
+.text.protected_write_io
+                0x0000000000003e10        0x8
+ .text.protected_write_io
+                0x0000000000003e10        0x8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_assemblePreprocess.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\system\src\protected_io.S.o
+                0x0000000000003e10                protected_write_io
+
+.rodata.multipliers_tau_calc
+                0x000000000080be18        0x8 load address 0x0000000000003e18
+ .rodata.multipliers_tau_calc
+                0x000000000080be18        0x8 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text           0x0000000000003e20        0x8
+ .text          0x0000000000003e20        0x8 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(mulsf3.o)
+                0x0000000000003e20                __mulsf3
+
+.text           0x0000000000003e28        0x6
+ .text          0x0000000000003e28        0x6 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libm.a(fp_nan.o)
+                0x0000000000003e28                __fp_nan
+
+.text           0x0000000000003e2e        0x4
+ .text          0x0000000000003e2e        0x4 C:/Users/I76627/.mchp_packs/Microchip/AVR-Lx_DFP/1.3.46/xc8/avr/lib/avrxmega3/crtavr32la32.o
+                0x0000000000003e2e                __vector_22
+                0x0000000000003e2e                __vector_28
+                0x0000000000003e2e                __vector_1
+                0x0000000000003e2e                __bad_interrupt
+                0x0000000000003e2e                __vector_6
+                0x0000000000003e2e                __vector_3
+                0x0000000000003e2e                __vector_23
+                0x0000000000003e2e                __vector_25
+                0x0000000000003e2e                __vector_11
+                0x0000000000003e2e                __vector_13
+                0x0000000000003e2e                __vector_17
+                0x0000000000003e2e                __vector_19
+                0x0000000000003e2e                __vector_9
+                0x0000000000003e2e                __vector_2
+                0x0000000000003e2e                __vector_15
+                0x0000000000003e2e                __vector_8
+                0x0000000000003e2e                __vector_14
+                0x0000000000003e2e                __vector_10
+                0x0000000000003e2e                __vector_16
+                0x0000000000003e2e                __vector_18
+                0x0000000000003e2e                __vector_20
+
+.rodata.gain_setting_int_cap
+                0x000000000080be32        0x4 load address 0x0000000000003e32
+ .rodata.gain_setting_int_cap
+                0x000000000080be32        0x4 C:\Users\I76627\AppData\Local\Temp\ccTh7Odv.ltrans0.ltrans.o
+
+.text._Exit     0x0000000000003e36        0x4
+ .text._Exit    0x0000000000003e36        0x4 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(_Exit.o)
+                0x0000000000003e36                _Exit
+
+.text.__dummy_fini
+                0x0000000000003e3a        0x2
+ .text.__dummy_fini
+                0x0000000000003e3a        0x2 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+                0x0000000000003e3a                _fini
+
+.text.__dummy_funcs_on_exit
+                0x0000000000003e3c        0x2
+ .text.__dummy_funcs_on_exit
+                0x0000000000003e3c        0x2 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+                0x0000000000003e3c                __funcs_on_exit
+
+.text.__dummy_simulator_exit
+                0x0000000000003e3e        0x2
+ .text.__dummy_simulator_exit
+                0x0000000000003e3e        0x2 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(exit.o)
+                0x0000000000003e3e                __simulator_exit
+
+.data.ptc_seq_node_cfg1
+                0x0000000000807814       0x14 load address 0x0000000000003e40
+ .data.ptc_seq_node_cfg1
+                0x0000000000807814       0x14 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807814                ptc_seq_node_cfg1
+
+.data.USART0_stream
+                0x0000000000807828       0x10 load address 0x0000000000003e54
+ .data.USART0_stream
+                0x0000000000807828       0x10 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\uart\src\usart0.c.o
+                0x0000000000807828                USART0_stream
+
+.data.qtlib_key_grp_config_set1
+                0x0000000000807838        0xa load address 0x0000000000003e64
+ .data.qtlib_key_grp_config_set1
+                0x0000000000807838        0xa CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807838                qtlib_key_grp_config_set1
+
+.data.qtlib_acq_set1
+                0x0000000000807842        0x8 load address 0x0000000000003e6e
+ .data.qtlib_acq_set1
+                0x0000000000807842        0x8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807842                qtlib_acq_set1
+
+.data.qtlib_key_set1
+                0x000000000080784a        0x8 load address 0x0000000000003e76
+ .data.qtlib_key_set1
+                0x000000000080784a        0x8 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000080784a                qtlib_key_set1
+
+.data.ptc_qtlib_acq_gen1
+                0x0000000000807852        0x6 load address 0x0000000000003e7e
+ .data.ptc_qtlib_acq_gen1
+                0x0000000000807852        0x6 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807852                ptc_qtlib_acq_gen1
+
+.data.qtlib_key_configs_set1
+                0x0000000000807858        0x3 load address 0x0000000000003e84
+ .data.qtlib_key_configs_set1
+                0x0000000000807858        0x3 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x0000000000807858                qtlib_key_configs_set1
+
+.data.acq_adc_config
+                0x000000000080786d        0x2 load address 0x0000000000003e87
+ .data.acq_adc_config
+                0x000000000080786d        0x2 CMakeFiles\avr32la32_cnano_out_of_box_firmware_vscode_mcc_default_default_XC8_compile.dir\C_\TaskMaster\AVR-LA\NPI\CNANO_OOB\Final_OOB\avr32la32-cnano-out-of-box-firmware-vscode-mcc\avr32la32-cnano-out-of-box-firmware-vscode-mcc\config.mcc\mcc_generated_files\touch\touch.c.o
+                0x000000000080786d                acq_adc_config
+
+.data._stdout   0x0000000000807883        0x2 load address 0x0000000000003e89
+ .data._stdout  0x0000000000807883        0x2 c:/progra~1/microc~1/xc8/v3.10/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega3\libc.a(stdout.o)
+                0x0000000000807883                _stdout

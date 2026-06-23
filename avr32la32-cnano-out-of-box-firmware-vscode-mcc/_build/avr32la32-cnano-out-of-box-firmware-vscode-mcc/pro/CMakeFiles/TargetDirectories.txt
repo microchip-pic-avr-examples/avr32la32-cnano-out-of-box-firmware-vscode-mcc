@@ -1,0 +1,5 @@
+C:/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/pro/CMakeFiles/avr32la32_cnano_out_of_box_firmware_vscode_mcc_pro_pro_toolchain_assemblePreprocess.dir
+C:/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/pro/CMakeFiles/avr32la32_cnano_out_of_box_firmware_vscode_mcc_pro_pro_toolchain_compile.dir
+C:/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/pro/CMakeFiles/avr32la32_cnano_out_of_box_firmware_vscode_mcc_pro_image_3Ipbdlj5.dir
+C:/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/pro/CMakeFiles/edit_cache.dir
+C:/avr32la32-cnano-out-of-box-firmware-vscode-mcc/avr32la32-cnano-out-of-box-firmware-vscode-mcc/_build/avr32la32-cnano-out-of-box-firmware-vscode-mcc/pro/CMakeFiles/rebuild_cache.dir
